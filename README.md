@@ -21,6 +21,7 @@ So we pick our own dates with finance. We take two updates and pause two. Nothin
 | File | The question it answers |
 |---|---|
 | [The full plan, 16 pages](erp-operating-plan-2027.pdf) | How does each part work? Page 16 covers other ERPs |
+| [Roadmap, support and the first 90 days](erp-roadmap-support-90-days.pdf) | What is coming, what happens when it breaks, and how does a new manager start? |
 | [Change calendar](01-change-calendar) | When can the ERP change, and when is it left alone? |
 | [Requests](02-requests) | Everyone wants their change first. Who goes first, and why? |
 | [Monthly report](03-monthly-report) | What does the CFO need to know, on one page? |
