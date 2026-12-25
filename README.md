@@ -51,6 +51,7 @@ These read on any screen:
 | [How the plan works](how-the-plan-works.md) | Why is it set up this way? Other ERPs and sources are here too |
 | [Roadmap, support and the first 90 days](roadmap-support-90-days.md) | What is coming, what happens when it breaks, and how does a new manager start? |
 | [Our own code](our-own-code.md) | What did we build ourselves, and do we still need it? |
+| [Three years](three-years.md) | What did this look like in 2025 and 2026, before there was a plan? |
 
 These are best on a computer:
 
