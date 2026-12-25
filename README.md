@@ -7,7 +7,7 @@ This is what it takes to run Dynamics 365 Finance & Operations (F&O) and custome
 ## What changes, and when
 
 <picture>
-  <source media="(max-width: 560px)" srcset="images/the-year-phone.png">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 900px)" srcset="images/the-year-phone.png">
   <img src="images/the-year.png" alt="Nine big changes in 2027. Microsoft updates on February 10 and July 24. Our own code on February 17, March 17, April 21, May 19, August 18, September 18 and October 20.">
 </picture>
 
@@ -34,7 +34,7 @@ In December we score all five, and hitting three or four is a good year.
 ## Who runs it
 
 <picture>
-  <source media="(max-width: 560px)" srcset="images/the-team-phone.png">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 900px)" srcset="images/the-team-phone.png">
   <img src="images/the-team.png" alt="An ERP manager, an ERP administrator, two developers, an EDI specialist and a security analyst in-house, with a Microsoft partner and a licensing company outside.">
 </picture>
 

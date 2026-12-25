@@ -10,7 +10,7 @@ So this plan doesn't wait for them. We install each update ourselves first, on a
 
 <picture>
   <source media="(max-width: 560px)" srcset="images/the-year-phone.png">
-  <source media="(max-width: 1000px)" srcset="images/the-year.png">
+  <source media="(max-width: 1279px)" srcset="images/the-year.png">
   <img src="images/calendar.png" alt="Every day of 2027: closes in gray, testing in pale yellow, Microsoft updates in yellow, our code pushes in black, and quality updates and fix windows as outlines.">
 </picture>
 
