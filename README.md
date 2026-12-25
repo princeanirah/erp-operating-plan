@@ -2,7 +2,7 @@
 
 How do you keep changing an ERP all year without getting in the way of the people closing the books?
 
-This is one year of running Dynamics 365 Finance & Operations (F&O) and customer engagement (CE), on two pages: what changes, what we want from the year, what it costs, and who does what.
+This is what it takes to run Dynamics 365 Finance & Operations (F&O) and customer engagement (CE), year after year. Two pages show what changes, what we want from the year, what it costs, and who does what.
 
 ![Page 1: nine big changes, five targets for the year, and where $840,200 goes.](images/two-pages-plan.png)
 
@@ -27,7 +27,7 @@ So we pick our own dates with finance. We take two updates and pause two. Nothin
 | [Test list and sign-off](04-testing) | What do we test, and can it go in? |
 | [How the plan works](how-the-plan-works.md) | Why is it set up this way? Sources are here too |
 
-This is a sample of how I would run the year. Larkmoor Kitchen Co., its people and its numbers are made up. The process is the real one, and Microsoft's F&O dates are the ones it publishes for 2027.
+This is a sample plan, built from 5+ years of running Dynamics 365. Larkmoor Kitchen Co., its people and its numbers are made up. The process is the real one, and Microsoft's F&O dates are the ones it publishes for 2027.
 
 ## Who did what
 
