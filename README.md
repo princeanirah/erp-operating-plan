@@ -4,6 +4,8 @@ How do you keep changing an ERP all year without getting in the way of the peopl
 
 This is what it takes to run Dynamics 365 Finance & Operations (F&O) and customer engagement (CE), year after year.
 
+Larkmoor Kitchen Co. makes pots and pans, packs them, and ships them to big retailers.
+
 ## What changes, and when
 
 <picture>
